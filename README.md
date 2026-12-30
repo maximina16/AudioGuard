@@ -1,4 +1,4 @@
-# AudioFixer (AudioGuard)
+# AudioGuard
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6?style=flat-square)
 ![Size](https://img.shields.io/badge/size-~44%20KB-2ecc71?style=flat-square)
@@ -45,8 +45,8 @@ On Windows 10/11 — especially on modern hybrid CPUs with Performance (P) and E
 
 1. Clone or download this repository:
    ```powershell
-   git clone https://github.com/maximina16/AudioFixer.git
-   cd AudioFixer
+   git clone https://github.com/maximina16/AudioGuard.git
+   cd AudioGuard
    ```
 2. Run **`Install.bat`** (automatically compiles `src/AudioGuard.cs` on your PC via Windows' built-in `csc.exe`, backs up original Windows MMCSS audio settings, installs to `%LOCALAPPDATA%\AudioGuard`, and starts protection immediately).
 3. Approve the single Windows UAC prompt.
