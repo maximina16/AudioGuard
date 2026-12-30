@@ -1,0 +1,17 @@
+{
+  "language": "auto",
+  "pollIntervalSeconds": 5,
+  "highCpuAlertThresholdPct": 25,
+  "enableGlobalHotkey": true,
+  "audiodgAffinityMask": "",
+  "companionAffinityMask": "",
+  "companionProcesses": [
+    "SteelSeriesSonar",
+    "voicemeeter",
+    "voicemeeterpro",
+    "voicemeeter8",
+    "voicemeeter8x64",
+    "WaveLink",
+    "NVIDIA Broadcast"
+  ]
+}

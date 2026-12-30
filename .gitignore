@@ -1,0 +1,13 @@
+# Build outputs (users can build locally in 1 second via Build.bat)
+AudioGuard.exe
+AudioGuard.pdb
+bin/
+obj/
+
+# Runtime logs, backups & local user config
+*.log
+*.log.old
+config.json
+install_status.txt
+backup/
+Yedek/
