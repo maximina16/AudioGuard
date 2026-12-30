@@ -1,6 +1,6 @@
-# AudioGuard (Türkçe)
+# AudioFixer / AudioGuard (Türkçe)
 
-**Oyun ve ağır sistem yükü altında oluşan Windows ses cızırtısını, patlamasını ve bozulmasını kalıcı olarak önleyen, ~40 KB boyutunda, sıfır bağımlılıklı açık kaynak koruyucu** — özellikle **Intel 12/13/14. Nesil / Core Ultra hibrit işlemcilerde (P-Core + E-Core)** **SteelSeries Sonar, Voicemeeter, Elgato Wave Link, NVIDIA Broadcast ve 96 kHz USB kulaklık/DAC** kullananlar için.
+**Oyun ve ağır sistem yükü altında oluşan Windows ses cızırtısını, patlamasını ve bozulmasını kalıcı olarak önleyen, ~44 KB boyutunda, sıfır bağımlılıklı açık kaynak koruyucu** — özellikle **Intel 12/13/14. Nesil / Core Ultra hibrit işlemcilerde (P-Core + E-Core)** **SteelSeries Sonar, Voicemeeter, Elgato Wave Link, NVIDIA Broadcast ve 96 kHz USB kulaklık/DAC** kullananlar için.
 
 > [English Documentation (README.md)](README.md)
 
@@ -33,7 +33,11 @@ Windows 10/11'de (özellikle P-Core + E-Core hibrit işlemcilerde) ağır bir oy
 
 ## Hızlı Kurulum
 
-1. Depoyu indirin veya klonlayın.
+1. Depoyu indirin veya klonlayın:
+   ```powershell
+   git clone https://github.com/maximina16/AudioFixer.git
+   cd AudioFixer
+   ```
 2. **`Install.bat`** dosyasını çalıştırın (`src/AudioGuard.cs` kaynak kodunu bilgisayarınızda derler, yedeği alır, `%LOCALAPPDATA%\AudioGuard` içine kurar ve korumayı hemen başlatır).
 3. Çıkan tek Windows UAC onayına **"Evet"** deyin.
 

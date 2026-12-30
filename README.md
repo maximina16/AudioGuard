@@ -1,6 +1,11 @@
-# AudioGuard
+# AudioFixer (AudioGuard)
 
-**Lightweight (~40 KB), zero-dependency open-source Windows audio stabilizer that fixes persistent audio crackling, popping, and static under heavy gaming loads** — especially on **Intel 12th/13th/14th/Core Ultra hybrid CPUs (P-Core + E-Core)** running **SteelSeries Sonar, Voicemeeter, Elgato Wave Link, NVIDIA Broadcast, or 96 kHz Hi-Res USB headsets/DACs**.
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6?style=flat-square)
+![Size](https://img.shields.io/badge/size-~44%20KB-2ecc71?style=flat-square)
+![Dependencies](https://img.shields.io/badge/dependencies-zero-2ecc71?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+
+**Lightweight (~44 KB), zero-dependency open-source Windows audio stabilizer that fixes persistent audio crackling, popping, and static under heavy gaming loads** — especially on **Intel 12th/13th/14th/Core Ultra hybrid CPUs (P-Core + E-Core)** running **SteelSeries Sonar, Voicemeeter, Elgato Wave Link, NVIDIA Broadcast, or 96 kHz Hi-Res USB headsets/DACs**.
 
 > [Türkçe Dokümantasyon için tıklayın (README.tr.md)](README.tr.md)
 
@@ -38,7 +43,11 @@ On Windows 10/11 — especially on modern hybrid CPUs with Performance (P) and E
 
 ### Option 1: Build & Install Locally (Recommended — Zero SmartScreen Warnings)
 
-1. Clone or download this repository.
+1. Clone or download this repository:
+   ```powershell
+   git clone https://github.com/maximina16/AudioFixer.git
+   cd AudioFixer
+   ```
 2. Run **`Install.bat`** (automatically compiles `src/AudioGuard.cs` on your PC via Windows' built-in `csc.exe`, backs up original Windows MMCSS audio settings, installs to `%LOCALAPPDATA%\AudioGuard`, and starts protection immediately).
 3. Approve the single Windows UAC prompt.
 
