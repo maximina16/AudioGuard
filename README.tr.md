@@ -33,6 +33,12 @@ Windows 10/11'de (özellikle P-Core + E-Core hibrit işlemcilerde) ağır bir oy
 
 ## Hızlı Kurulum
 
+### 1. Yol: Hazır Kurulum Paketini İndir (En Hızlı)
+1. [Son Sürüm (Releases)](https://github.com/maximina16/AudioGuard/releases/latest) sayfasından **`AudioGuard-v1.0.0-win64.zip`** dosyasını indirin.
+2. Klasöre çıkarıp **`Install.bat`** dosyasına çift tıklayın.
+3. Çıkan tek Windows UAC onayına **"Evet"** deyin.
+
+### 2. Yol: Kaynak Koddan Kendi PC'nde Derleyerek Kur (SmartScreen Uyarısız)
 1. Depoyu indirin veya klonlayın:
    ```powershell
    git clone https://github.com/maximina16/AudioGuard.git

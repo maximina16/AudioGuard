@@ -41,7 +41,13 @@ On Windows 10/11 — especially on modern hybrid CPUs with Performance (P) and E
 
 ## Quick Start
 
-### Option 1: Build & Install Locally (Recommended — Zero SmartScreen Warnings)
+### Option 1: Download Ready-to-Install ZIP (Fastest)
+
+1. Download **`AudioGuard-v1.0.0-win64.zip`** from the [Latest Release](https://github.com/maximina16/AudioGuard/releases/latest).
+2. Extract the folder and double-click **`Install.bat`**.
+3. Approve the single Windows UAC prompt.
+
+### Option 2: Build & Install Locally From Source (Zero SmartScreen Warnings)
 
 1. Clone or download this repository:
    ```powershell

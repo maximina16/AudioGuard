@@ -1,8 +1,11 @@
-# Build outputs (users can build locally in 1 second via Build.bat)
+# Build & release packaging outputs (users can build locally in 1 second via Build.bat)
 AudioGuard.exe
 AudioGuard.pdb
 bin/
 obj/
+dist/
+*.zip
+SHA256SUMS.txt
 
 # Runtime logs, backups & local user config
 *.log
@@ -10,4 +13,3 @@ obj/
 config.json
 install_status.txt
 backup/
-Yedek/
